@@ -6600,3 +6600,297 @@ date,ticker,name,kind,signals,stars,score,entry,stop,target,currency,country,sou
 2026-12-08,TSLA,"Tesla, Inc.",golden_cross,"Trend dreht nach oben, Langfristiger Trend gebrochen",1,1.5700,364.7000,324.3763,498.8300,USD,US,live
 2026-12-08,FSK,FS KKR Capital Corp.,golden_cross,"Trend dreht nach oben, Langfristiger Trend gebrochen",1,1.0800,11.0400,10.4031,15.8000,USD,US,live
 2026-12-08,BOSS.DE,Hugo Boss,pullback_sma50,Rücksetzer im Aufwärtstrend,1,0.9600,37.9300,37.3789,40.5200,EUR,DE,live
+2026-12-09,TUI1.DE,TUI,golden_cross,"Trend dreht nach oben, Zurück im langfristigen Aufwärtstrend, Ungewöhnlich viel Handel, Kurssprung nach oben",5,9.5200,7.4380,7.0063,9.5580,EUR,DE,live
+2026-12-09,SAX.DE,Ströer,breakout_52w,"Neues Jahreshoch, Ungewöhnlich viel Handel",5,9.5000,43.9000,41.2293,49.2414,EUR,DE,live
+2026-12-09,MBX,"MBX Biosciences, Inc.",breakout_52w,"Neues Jahreshoch, Ungewöhnlich viel Handel, Kurssprung nach oben",5,8.9400,74.8886,62.4882,99.6894,USD,US,live
+2026-12-09,NAVN,"Navan, Inc.",breakout_52w,"Neues Jahreshoch, Ungewöhnlich viel Handel, Kurssprung nach oben",4,8.2500,34.3900,30.9661,41.2379,USD,US,live
+2026-12-09,SNPS,"Synopsys, Inc.",pullback_sma50,"Rücksetzer im Aufwärtstrend, Zurück im langfristigen Aufwärtstrend, Kurssprung nach oben",4,7.6200,447.7699,406.4282,539.4800,USD,US,live
+2026-12-09,MKL,Markel Group Inc.,pullback_sma50,"Rücksetzer im Aufwärtstrend, Trend dreht nach oben",4,7.1700,1915.2800,1848.8579,2207.5901,USD,US,live
+2026-12-09,CHWY,"Chewy, Inc.",reclaim_sma200,"Zurück im langfristigen Aufwärtstrend, Ungewöhnlich viel Handel, Kurssprung nach oben",4,7.1300,26.8850,24.3790,37.3400,USD,US,live
+2026-12-09,ORLY,"O'Reilly Automotive, Inc.",pullback_sma50,"Rücksetzer im Aufwärtstrend, Trend dreht nach oben",4,7.1200,90.9500,86.6661,102.1100,USD,US,live
+2026-12-09,AXS,Axis Capital Holdings Limited,pullback_sma50,"Rücksetzer im Aufwärtstrend, Trend dreht nach oben",4,7.0200,103.5550,99.1971,119.9900,USD,US,live
+2026-12-09,MPLX,MPLX LP Common Units Representing Limited Partner Interests,pullback_sma50,"Rücksetzer im Aufwärtstrend, Trend dreht nach oben",3,6.9300,58.5000,56.2525,62.9950,USD,US,live
+2026-12-09,TRU,TransUnion,pullback_sma50,"Rücksetzer im Aufwärtstrend, Trend dreht nach oben",3,6.9200,76.3150,70.7083,89.1200,USD,US,live
+2026-12-09,SMWB,Similarweb Ltd.,pullback_sma50,Rücksetzer im Aufwärtstrend,3,6.5300,8.3800,7.4097,10.3206,USD,US,live
+2026-12-09,PLSE,"Pulse Biosciences, Inc",pullback_sma50,Rücksetzer im Aufwärtstrend,3,6.4800,51.8000,45.3028,64.7944,USD,US,live
+2026-12-09,CBRL,"Cracker Barrel Old Country Store, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,3,6.4700,67.6500,60.8833,81.1833,USD,US,live
+2026-12-09,LIFE,Ethos Technologies Inc.,pullback_sma50,Rücksetzer im Aufwärtstrend,3,6.4400,36.3150,31.5316,49.9800,USD,US,live
+2026-12-09,ECO,Okeanis Eco Tankers Corp.,pullback_sma50,Rücksetzer im Aufwärtstrend,3,6.4300,86.7152,79.3290,102.5600,USD,US,live
+2026-12-09,SHOP,Shopify Inc. - Class A Subordinate Voting Shares,pullback_sma50,Rücksetzer im Aufwärtstrend,3,6.4000,154.6600,138.2463,187.4874,USD,US,live
+2026-12-09,BLKB,"Blackbaud, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,3,6.4000,52.3200,48.0051,64.8400,USD,US,live
+2026-12-09,NIQ,NIQ Global Intelligence plc,pullback_sma50,Rücksetzer im Aufwärtstrend,3,6.3900,18.1250,16.3944,21.5862,USD,US,live
+2026-12-09,CRWD,"CrowdStrike Holdings, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,3,6.3500,247.8450,214.5706,314.3939,USD,US,live
+2026-12-09,ZETA,Zeta Global Holdings Corp.,pullback_sma50,Rücksetzer im Aufwärtstrend,3,6.3100,34.3853,30.1381,42.8797,USD,US,live
+2026-12-09,PLTR,Palantir Technologies Inc.,pullback_sma50,Rücksetzer im Aufwärtstrend,3,6.2900,186.7200,169.3897,221.3805,USD,US,live
+2026-12-09,GME,GameStop Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,3,6.2900,25.4900,23.5209,29.4283,USD,US,live
+2026-12-09,WAY,Waystar Holding Corp.,pullback_sma50,Rücksetzer im Aufwärtstrend,3,6.2700,28.4600,26.1795,34.6500,USD,US,live
+2026-12-09,THC,Tenet Healthcare Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,3,6.2400,276.4000,257.4008,314.3984,USD,US,live
+2026-12-09,DHT,"DHT Holdings, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,3,6.2400,22.9750,21.1219,26.9100,USD,US,live
+2026-12-09,MANE,"Veradermics, Incorporated",pullback_sma50,Rücksetzer im Aufwärtstrend,3,6.2200,129.5950,114.7066,159.3717,USD,US,live
+2026-12-09,GIC,Global Industrial Company,pullback_sma50,Rücksetzer im Aufwärtstrend,3,6.2000,45.5900,42.9356,51.6300,USD,US,live
+2026-12-09,VFC,V.F. Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,3,6.1900,18.8750,17.2087,22.4100,USD,US,live
+2026-12-09,KMTS,"Kestra Medical Technologies, Ltd.",pullback_sma50,Rücksetzer im Aufwärtstrend,3,6.1600,28.2450,24.8635,35.0080,USD,US,live
+2026-12-09,HAFN,Hafnia Limited,pullback_sma50,Rücksetzer im Aufwärtstrend,3,6.1400,9.7601,9.1260,11.1150,USD,US,live
+2026-12-09,TMO,Thermo Fisher Scientific Inc,pullback_sma50,Rücksetzer im Aufwärtstrend,3,6.1300,694.1850,657.0791,768.3969,USD,US,live
+2026-12-09,FET,"Forum Energy Technologies, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,3,6.1300,78.6700,71.4377,93.1346,USD,US,live
+2026-12-09,PRGO,Perrigo Company plc,pullback_sma50,Rücksetzer im Aufwärtstrend,3,6.1100,15.7200,14.3789,18.4022,USD,US,live
+2026-12-09,HGTY,"Hagerty, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,3,6.1100,16.0200,14.9841,19.4110,USD,US,live
+2026-12-09,DSGX,The Descartes Systems Group Inc.,pullback_sma50,Rücksetzer im Aufwärtstrend,3,6.0900,91.9900,86.1421,103.6859,USD,US,live
+2026-12-09,IDT,IDT Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,3,6.0900,79.2500,73.6962,90.3576,USD,US,live
+2026-12-09,RBLX,Roblox Corporation,golden_cross,Trend dreht nach oben,3,6.0800,68.1650,61.0850,99.9800,USD,US,live
+2026-12-09,AEO,"American Eagle Outfitters, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,3,6.0800,20.2350,18.2548,28.4600,USD,US,live
+2026-12-09,AVAH,Aveanna Healthcare Holdings Inc.,pullback_sma50,Rücksetzer im Aufwärtstrend,3,6.0400,12.4000,11.3535,14.7100,USD,US,live
+2026-12-09,TRMD,TORM plc,pullback_sma50,Rücksetzer im Aufwärtstrend,3,6.0300,37.6800,35.2157,43.3100,USD,US,live
+2026-12-09,RUSHB,"Rush Enterprises, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,3,6.0100,58.6500,54.2273,67.4955,USD,US,live
+2026-12-09,TGLS,Tecnoglass Holdings Inc.,golden_cross,Trend dreht nach oben,3,6.0000,59.1550,54.6028,68.2594,USD,US,live
+2026-12-09,XHG,XChange TEC.INC,breakout_52w,"Neues Jahreshoch, Ungewöhnlich viel Handel, Kurssprung nach oben",3,6.0000,8.4500,7.0964,11.1573,USD,US,live
+2026-12-09,CXT,"Crane NXT, Co.",pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.9600,55.1600,50.5351,64.4098,USD,US,live
+2026-12-09,TBCH,Turtle Beach Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.9400,15.5350,13.8117,18.9816,USD,US,live
+2026-12-09,MOD,"Modexus Solutions, Inc.",reclaim_sma200,"Zurück im langfristigen Aufwärtstrend, Ungewöhnlich viel Handel, Kurssprung nach oben",3,5.9200,252.0400,216.7270,323.2500,USD,US,live
+2026-12-09,DNTH,"Dianthus Therapeutics, Inc.",reclaim_sma200,"Zurück im langfristigen Aufwärtstrend, Kurssprung nach oben",3,5.9100,94.7350,82.1919,119.8212,USD,US,live
+2026-12-09,PYPL,"PayPal Holdings, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.9000,57.0100,53.7057,63.6186,USD,US,live
+2026-12-09,SBH,"Sally Beauty Holdings, Inc. (Name to be changed from Sally Holdings, Inc.)",pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.8800,17.9900,16.5635,21.0600,USD,US,live
+2026-12-09,RGEN,Repligen Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.8700,176.1800,161.0122,206.5156,USD,US,live
+2026-12-09,GPC,Genuine Parts Company,pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.8600,126.2400,118.3889,151.5700,USD,US,live
+2026-12-09,GH,"Guardant Health, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.8400,167.9833,151.5549,200.8401,USD,US,live
+2026-12-09,NSP,"Insperity, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.8400,51.0900,46.5314,60.2071,USD,US,live
+2026-12-09,MRVI,"Maravai LifeSciences Holdings, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.8400,7.3150,6.3769,9.4200,USD,US,live
+2026-12-09,IOT,Samsara Inc.,pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.8300,42.3000,37.9561,50.9878,USD,US,live
+2026-12-09,CXM,"Sprinklr, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.8200,6.4050,5.8467,8.2750,USD,US,live
+2026-12-09,SNY,Sanofi,golden_cross,Trend dreht nach oben,3,5.8100,53.6950,51.4125,58.2600,USD,US,live
+2026-12-09,ABBV,AbbVie Inc.,pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.8000,287.9902,275.5086,312.9535,USD,US,live
+2026-12-09,WEN,Wendy's Company (The),golden_cross,Trend dreht nach oben,3,5.8000,9.2550,8.5731,10.6188,USD,US,live
+2026-12-09,HCA,"HCA Healthcare, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.7700,473.7400,442.6128,556.5200,USD,US,live
+2026-12-09,RGA,"Reinsurance Group of America, Incorporated",pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.7700,267.7183,257.5333,288.0884,USD,US,live
+2026-12-09,RDVT,"Red Violet, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.7600,74.0500,66.8340,88.4821,USD,US,live
+2026-12-09,WNC,Wabash National Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.7600,11.8900,10.3321,15.0058,USD,US,live
+2026-12-09,FNKO,"Funko, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.7600,6.4100,5.7037,7.8226,USD,US,live
+2026-12-09,FPE3.DE,Fuchs (Vorzugsaktien),pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.7600,44.1400,42.7044,47.0112,EUR,DE,live
+2026-12-09,CTAS,Cintas Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.7500,223.2100,213.4000,242.8300,USD,US,live
+2026-12-09,MMSI,"Merit Medical Systems, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.7500,89.0200,83.4998,100.0603,USD,US,live
+2026-12-09,BEI.DE,Beiersdorf,pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.7500,80.3600,77.0641,110.1500,EUR,DE,live
+2026-12-09,TNET,"TriNet Group, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.7500,65.7600,60.2382,76.8036,USD,US,live
+2026-12-09,IQV,"IQVIA Holdings, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.7300,261.6000,244.1029,296.5941,USD,US,live
+2026-12-09,MEDP,"Medpace Holdings, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.7200,626.6600,588.6007,702.7785,USD,US,live
+2026-12-09,BBIO,"BridgeBio Pharma, Inc.",golden_cross,Trend dreht nach oben,3,5.7100,89.2200,83.3334,100.9931,USD,US,live
+2026-12-09,HHH,Howard Hughes Holdings Inc.,pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.7000,76.5100,71.5607,87.0000,USD,US,live
+2026-12-09,ASO,"Academy Sports and Outdoors, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.6800,62.3400,56.4169,74.1863,USD,US,live
+2026-12-09,EAT,"Brinker International, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.6700,202.6850,183.5574,254.9900,USD,US,live
+2026-12-09,SONY,Sony Group Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.6700,25.9350,24.7470,28.6500,USD,US,live
+2026-12-09,ATAT,Atour Lifestyle Holdings Limited,golden_cross,Trend dreht nach oben,3,5.6700,40.7200,38.4649,45.2301,USD,US,live
+2026-12-09,AGYS,"Agilysys, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.6600,116.2450,107.3604,134.0142,USD,US,live
+2026-12-09,EMR,Emerson Electric Company,pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.6500,161.7650,151.7086,181.8778,USD,US,live
+2026-12-09,RMD,ResMed Inc.,pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.6500,236.9000,223.7085,277.6700,USD,US,live
+2026-12-09,CHEF,"The Chefs' Warehouse, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.6500,108.6150,101.4166,123.0119,USD,US,live
+2026-12-09,CTSH,Cognizant Technology Solutions Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.6400,63.7150,58.8001,87.0300,USD,US,live
+2026-12-09,SCL,Stepan Company,pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.6400,66.0300,62.5934,72.9033,USD,US,live
+2026-12-09,BWFG,"Bankwell Financial Group, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.6400,67.9700,64.6679,74.5742,USD,US,live
+2026-12-09,THG,Hanover Insurance Group Inc,pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.6300,241.5300,232.1037,260.3827,USD,US,live
+2026-12-09,JOYY,JOYY Inc.,pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.6200,81.3100,76.9064,90.1171,USD,US,live
+2026-12-09,UVE,UNIVERSAL INSURANCE HOLDINGS INC,pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.6200,46.4500,43.9549,51.4401,USD,US,live
+2026-12-09,GRMN,Garmin Ltd.,pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.6100,288.6500,271.6123,322.7253,USD,US,live
+2026-12-09,TNK,Teekay Tankers Ltd.,pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.6100,93.8500,87.8108,110.6500,USD,US,live
+2026-12-09,GXO,"GXO Logistics, Inc.",golden_cross,Trend dreht nach oben,3,5.6000,58.4700,54.9558,66.8500,USD,US,live
+2026-12-09,AAPL,Apple Inc.,pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.5800,351.4800,337.2526,379.9349,USD,US,live
+2026-12-09,SAM,"Boston Beer Company, Inc. (The)",golden_cross,Trend dreht nach oben,3,5.5800,215.2825,201.7946,264.4600,USD,US,live
+2026-12-09,ADUS,Addus HomeCare Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.5800,120.6400,114.1268,133.6664,USD,US,live
+2026-12-09,NDSN,Nordson Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.5700,331.3900,315.4886,363.1929,USD,US,live
+2026-12-09,CHE,Chemed Corp,pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.5700,535.8650,509.8382,587.9186,USD,US,live
+2026-12-09,DG,Dollar General Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.5600,132.4700,123.2032,158.2300,USD,US,live
+2026-12-09,IR,Ingersoll Rand Inc.,golden_cross,Trend dreht nach oben,3,5.5500,88.4300,83.1041,100.9600,USD,US,live
+2026-12-09,TNL,Travel   Leisure Co. Common  Stock,golden_cross,Trend dreht nach oben,3,5.5500,82.8100,78.4441,91.5418,USD,US,live
+2026-12-09,EVTC,"Evertec, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.5500,31.0000,28.5813,35.8374,USD,US,live
+2026-12-09,MTCH,"Match Group, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.5400,41.9850,39.3709,47.2133,USD,US,live
+2026-12-09,AVY,Avery Dennison Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.5400,184.3100,176.4945,199.9409,USD,US,live
+2026-12-09,PRVA,"Privia Health Group, Inc.",golden_cross,Trend dreht nach oben,3,5.5400,26.2450,24.5659,29.6032,USD,US,live
+2026-12-09,PSO,"Pearson, Plc",pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.5400,16.9200,16.2926,18.4300,USD,US,live
+2026-12-09,SHEL,Shell PLC,pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.5300,99.6800,96.4128,109.3700,USD,US,live
+2026-12-09,RL,Ralph Lauren Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.5300,390.2400,366.0172,438.6856,USD,US,live
+2026-12-09,HAYW,"Hayward Holdings, Inc.",golden_cross,Trend dreht nach oben,3,5.5300,16.6250,15.5826,18.7097,USD,US,live
+2026-12-09,ZBIO,"Zenas BioPharma, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.5300,27.1100,23.4264,44.6000,USD,US,live
+2026-12-09,YUMC,"Yum China Holdings, Inc.",golden_cross,Trend dreht nach oben,3,5.5200,52.1300,49.5972,58.3900,USD,US,live
+2026-12-09,SGMT,Sagimet Biosciences Inc. - Series A,pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.5100,9.8700,8.6240,12.3620,USD,US,live
+2026-12-09,MH,"McGraw Hill, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,3,5.5100,12.8750,11.5753,17.7700,USD,US,live
+2026-12-09,COMP,"Compass, Inc.",golden_cross,Trend dreht nach oben,2,5.4900,10.9350,9.9032,13.9550,USD,US,live
+2026-12-09,CNK,"Cinemark Holdings Inc Cinemark Holdings, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.4900,38.9300,36.2723,44.2454,USD,US,live
+2026-12-09,VRTX,Vertex Pharmaceuticals Incorporated,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.4800,540.4700,505.4492,610.5115,USD,US,live
+2026-12-09,ITW,Illinois Tool Works Inc.,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.4800,285.6600,273.6489,309.6821,USD,US,live
+2026-12-09,APPF,"AppFolio, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.4800,214.1750,197.4602,247.6046,USD,US,live
+2026-12-09,EPC,Edgewell Personal Care Company,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.4800,27.9000,25.9000,31.9000,USD,US,live
+2026-12-09,BWLP,BW LPG Limited,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.4700,24.3100,22.7462,27.4376,USD,US,live
+2026-12-09,MTX.DE,MTU Aero Engines,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.4600,352.3000,328.2598,404.8000,EUR,DE,live
+2026-12-09,LGND,Ligand Pharmaceuticals Incorporated,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.4500,299.5000,275.5149,347.4702,USD,US,live
+2026-12-09,HG,"Hamilton Insurance Group, Ltd.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.4500,37.1200,35.2720,40.8161,USD,US,live
+2026-12-09,PGR,Progressive Corporation (The),pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.4400,231.0750,221.0260,251.1730,USD,US,live
+2026-12-09,ECPG,Encore Capital Group Inc,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.4400,102.6400,94.3489,126.7400,USD,US,live
+2026-12-09,ICUI,"ICU Medical, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.4300,168.8550,157.1275,192.8500,USD,US,live
+2026-12-09,HUM,Humana Inc.,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.4200,423.4000,387.3079,495.5842,USD,US,live
+2026-12-09,FAST,Fastenal Company,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.4200,53.4100,50.9787,58.2726,USD,US,live
+2026-12-09,BIO,"Bio-Rad Laboratories, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.4200,367.3300,344.3079,413.3743,USD,US,live
+2026-12-09,ACGL,Arch Capital Group Ltd.,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.4000,104.5400,100.0709,113.6300,USD,US,live
+2026-12-09,SWBI,"Smith & Wesson Brands, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.4000,15.0200,13.3906,18.2787,USD,US,live
+2026-12-09,CNXN,"PC Connection, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.4000,84.7900,79.2455,96.9100,USD,US,live
+2026-12-09,SYNA,Synaptics Incorporated,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.3900,115.8750,113.4670,149.1100,USD,US,live
+2026-12-09,WAB,Westinghouse Air Brake Technologies Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.3800,295.9500,279.2850,329.2801,USD,US,live
+2026-12-09,APG,APi Group Corporation,golden_cross,Trend dreht nach oben,2,5.3800,45.6900,42.5291,52.0119,USD,US,live
+2026-12-09,WTS,"Watts Water Technologies, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.3600,362.4900,340.2645,406.9410,USD,US,live
+2026-12-09,HPQ,HP Inc.,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.3500,30.2100,27.2515,36.2300,USD,US,live
+2026-12-09,SEIC,SEI Investments Company,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.3500,107.0300,101.5011,118.0878,USD,US,live
+2026-12-09,AFG,"American Financial Group, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.3400,152.8100,147.1564,164.1172,USD,US,live
+2026-12-09,WKC,World Kinect Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.3400,36.3500,34.4229,41.2000,USD,US,live
+2026-12-09,SXC,"SunCoke Energy, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.3400,10.4550,9.7511,11.8629,USD,US,live
+2026-12-09,CPK,Chesapeake Utilities Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.3300,137.3200,132.2588,147.4425,USD,US,live
+2026-12-09,KFRC,"Kforce, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.3300,53.7600,49.7668,61.7500,USD,US,live
+2026-12-09,LW,"Lamb Weston Holdings, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.3200,51.6000,48.2031,60.5500,USD,US,live
+2026-12-09,AYI,Acuity Inc.,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.3200,326.7100,306.5360,380.1700,USD,US,live
+2026-12-09,MET,"MetLife, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.3100,99.3400,94.8039,108.4123,USD,US,live
+2026-12-09,STNG,Scorpio Tankers Inc.,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.3100,83.2200,77.7653,95.6000,USD,US,live
+2026-12-09,TLN,Talen Energy Corporation,golden_cross,Trend dreht nach oben,2,5.3000,374.8750,339.7483,449.8410,USD,US,live
+2026-12-09,BMRN,BioMarin Pharmaceutical Inc.,golden_cross,Trend dreht nach oben,2,5.3000,67.4625,62.9869,76.4138,USD,US,live
+2026-12-09,DAC,Danaos Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.3000,153.0600,145.9816,172.7600,USD,US,live
+2026-12-09,CXW,"CoreCivic, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.2900,31.8850,29.1342,37.3865,USD,US,live
+2026-12-09,ZYME,Zymeworks Inc.,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.2900,27.8700,25.3211,32.9679,USD,US,live
+2026-12-09,WLY,"John Wiley & Sons, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.2900,49.1200,45.0122,57.4499,USD,US,live
+2026-12-09,ABT,Abbott Laboratories,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.2800,105.8900,99.9439,129.6400,USD,US,live
+2026-12-09,YUM,"Yum! Brands, Inc.",golden_cross,Trend dreht nach oben,2,5.2800,169.4400,162.6174,183.0852,USD,US,live
+2026-12-09,AMCR,Amcor plc,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.2800,43.8750,41.6881,50.9400,USD,US,live
+2026-12-09,GHC,Graham Holdings Company,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.2800,1227.3400,1161.6005,1358.8189,USD,US,live
+2026-12-09,TAC,TransAlta Corporation,golden_cross,Trend dreht nach oben,2,5.2800,14.3300,13.2935,16.4029,USD,US,live
+2026-12-09,NMM,Navios Maritime Partners LP Common Units Representing Limited Partner Interests,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.2800,87.4800,82.7455,97.0000,USD,US,live
+2026-12-09,CNNE,"Cannae Holdings, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.2800,16.5150,15.2538,19.0374,USD,US,live
+2026-12-09,META,"Meta Platforms, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.2700,648.1901,599.9140,779.8200,USD,US,live
+2026-12-09,COP,ConocoPhillips,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.2700,136.3750,129.6862,154.2800,USD,US,live
+2026-12-09,BMY,Bristol-Myers Squibb Company,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.2600,62.7600,59.3071,69.6657,USD,US,live
+2026-12-09,BLK,"BlackRock, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.2500,1140.6550,1082.2038,1257.5576,USD,US,live
+2026-12-09,PKG,Packaging Corporation of America,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.2500,245.3500,233.8717,268.3067,USD,US,live
+2026-12-09,FWRG,"First Watch Restaurant Group, Inc.",golden_cross,Trend dreht nach oben,2,5.2500,13.2200,11.9427,17.7040,USD,US,live
+2026-12-09,CSX,CSX Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.2400,50.2950,48.0723,54.7405,USD,US,live
+2026-12-09,IEX,IDEX Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.2200,234.7700,223.5878,257.1344,USD,US,live
+2026-12-09,BF-B,Brown Forman Inc,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.2200,28.8700,26.9074,32.7951,USD,US,live
+2026-12-09,AGIO,"Agios Pharmaceuticals, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.2200,32.5700,29.6155,44.0900,USD,US,live
+2026-12-09,HWKN,"Hawkins, Inc.",golden_cross,Trend dreht nach oben,2,5.2200,155.9650,147.9164,174.1200,USD,US,live
+2026-12-09,CVX,Chevron Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.2100,212.8100,204.5632,236.4800,USD,US,live
+2026-12-09,PFE,"Pfizer, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.2100,28.5200,27.3024,31.4400,USD,US,live
+2026-12-09,FERG,Ferguson Enterprises Inc.,golden_cross,Trend dreht nach oben,2,5.2100,258.7300,243.5351,289.1199,USD,US,live
+2026-12-09,TNIE.DE,Tonies,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.2100,12.8200,11.6968,15.0663,EUR,DE,live
+2026-12-09,HSHP,Himalaya Shipping Ltd.,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.2100,16.8200,15.8704,19.5500,USD,US,live
+2026-12-09,CGAU,Centerra Gold Inc.,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.1900,20.3950,18.5667,24.5200,USD,US,live
+2026-12-09,LBRX,LB Pharmaceuticals Inc,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.1900,40.2800,35.0215,50.7970,USD,US,live
+2026-12-09,UTL,UNITIL Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.1900,55.8100,53.8293,59.7715,USD,US,live
+2026-12-09,MRK,"Merck & Company, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.1800,142.7850,134.7998,158.7554,USD,US,live
+2026-12-09,YMM,Full Truck Alliance Co. Ltd.,golden_cross,Trend dreht nach oben,2,5.1700,9.3711,8.7809,12.1100,USD,US,live
+2026-12-09,IMAX,Imax Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.1700,49.3900,46.0632,57.7300,USD,US,live
+2026-12-09,CSW,"CSW Industrials, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.1700,291.0300,269.7030,355.4830,USD,US,live
+2026-12-09,EVRG,"Evergy, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.1500,85.6300,83.0341,90.8217,USD,US,live
+2026-12-09,LAMR,Lamar Advertising Company,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.1500,156.8300,151.0346,168.4207,USD,US,live
+2026-12-09,VIR,"Vir Biotechnology, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.1500,10.7400,9.5936,14.3800,USD,US,live
+2026-12-09,EPAC,Enerpac Tool Group Corp.,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.1500,37.7700,35.3125,43.9700,USD,US,live
+2026-12-09,AIG,"American International Group, Inc. New",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.1300,79.1050,76.0327,87.2900,USD,US,live
+2026-12-09,AOS,A.O. Smith Corporation,golden_cross,Trend dreht nach oben,2,5.1300,65.1250,61.8348,81.8700,USD,US,live
+2026-12-09,RDNT,"RadNet, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.1300,71.3800,65.0675,84.0050,USD,US,live
+2026-12-09,TX,Ternium S.A. Ternium S.A.,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.1300,53.5400,50.2528,60.2100,USD,US,live
+2026-12-09,TPG,TPG Inc.,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.1200,47.3200,43.3091,70.3800,USD,US,live
+2026-12-09,FMX,Fomento Economico Mexicano S.A.B. de C.V.,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.1200,126.4800,120.6744,141.4700,USD,US,live
+2026-12-09,KMB,Kimberly-Clark Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.1100,106.7050,101.6426,116.8298,USD,US,live
+2026-12-09,LTC,"LTC Properties, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.1000,42.9050,40.8978,46.9200,USD,US,live
+2026-12-09,UNP,Union Pacific Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.0900,292.2098,279.8378,316.9539,USD,US,live
+2026-12-09,UPS,"United Parcel Service, Inc.",golden_cross,Trend dreht nach oben,2,5.0700,113.5235,108.3637,123.8430,USD,US,live
+2026-12-09,FBIN,"Fortune Brands Innovations, Inc.",golden_cross,Trend dreht nach oben,2,5.0700,47.0400,43.7602,64.8400,USD,US,live
+2026-12-09,AMZN,"Amazon.com, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.0500,258.4250,241.2581,292.7588,USD,US,live
+2026-12-09,BAS.DE,BASF,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.0400,52.1500,50.2457,56.5600,EUR,DE,live
+2026-12-09,MIDD,The Middleby Corporation,golden_cross,Trend dreht nach oben,2,5.0400,130.0500,122.7858,148.5500,USD,US,live
+2026-12-09,PDM,"Piedmont Realty Trust, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.0400,9.4905,9.0328,10.4059,USD,US,live
+2026-12-09,OKTA,"Okta, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.0300,210.1550,175.5577,279.3495,USD,US,live
+2026-12-09,RS,"Reliance, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.0300,410.0900,386.6183,457.0335,USD,US,live
+2026-12-09,KTB,"Kontoor Brands, Inc.",golden_cross,Trend dreht nach oben,2,5.0300,78.0800,72.2414,89.7571,USD,US,live
+2026-12-09,DE,Deere & Company,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.0200,658.0300,616.7293,740.6315,USD,US,live
+2026-12-09,EOG,"EOG Resources, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.0200,149.2100,142.0395,165.9300,USD,US,live
+2026-12-09,CNO,"CNO Financial Group, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.0200,55.2100,52.8601,59.9098,USD,US,live
+2026-12-09,NSC,Norfolk Southern Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.0100,328.1200,313.9058,358.6000,USD,US,live
+2026-12-09,PRU,"Prudential Financial, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.0100,117.5500,112.3219,128.7800,USD,US,live
+2026-12-09,CHDN,"Churchill Downs, Incorporated",golden_cross,Trend dreht nach oben,2,5.0100,96.0550,90.4341,118.3500,USD,US,live
+2026-12-09,KSPI,Joint Stock Company Kaspi.kz - American Depository Shares,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.0100,89.6200,84.5675,109.9400,USD,US,live
+2026-12-09,KB,KB Financial Group Inc,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.0100,116.8250,111.1603,133.2900,USD,US,live
+2026-12-09,AME,"AMETEK, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.0000,237.2450,224.5805,262.5741,USD,US,live
+2026-12-09,CUZ,Cousins Properties Incorporated,pullback_sma50,Rücksetzer im Aufwärtstrend,2,5.0000,29.4600,28.1468,32.9500,USD,US,live
+2026-12-09,CNI,Canadian National Railway Company,pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.9900,125.1700,120.5266,134.4567,USD,US,live
+2026-12-09,RYZ,Ryerson Holding Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.9900,28.2300,25.4262,33.8377,USD,US,live
+2026-12-09,BANF,BancFirst Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.9600,115.0900,109.7534,125.7631,USD,US,live
+2026-12-09,ASH,Ashland Inc.,pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.9500,72.0550,68.9995,79.5000,USD,US,live
+2026-12-09,AAMI,Acadian Asset Management Inc.,pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.9500,89.6550,82.7871,103.3908,USD,US,live
+2026-12-09,FTK,"Flotek Industries, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.9400,26.1100,22.8355,39.6700,USD,US,live
+2026-12-09,SXT,Sensient Technologies Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.9300,124.5700,116.7800,140.1499,USD,US,live
+2026-12-09,KMI,"Kinder Morgan, Inc.",golden_cross,Trend dreht nach oben,2,4.9200,33.0850,31.5827,36.0896,USD,US,live
+2026-12-09,BEN,"Franklin Templeton, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.9200,33.9550,31.9545,37.9560,USD,US,live
+2026-12-09,SBRA,"Sabra Health Care REIT, Inc.",golden_cross,Trend dreht nach oben,2,4.9200,21.8500,20.9354,23.6791,USD,US,live
+2026-12-09,GRNT,"Granite Ridge Resources, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.9200,5.3150,4.8387,6.5350,USD,US,live
+2026-12-09,SIE.DE,Siemens,pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.9100,267.0500,252.8889,295.3721,EUR,DE,live
+2026-12-09,ZGN,Ermenegildo Zegna N.V.,pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.9100,13.2050,12.2598,15.9500,USD,US,live
+2026-12-09,JNJ,Johnson & Johnson,pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.9000,263.9600,251.7569,290.2500,USD,US,live
+2026-12-09,RVMD,"Revolution Medicines, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.9000,182.3650,166.3053,224.3100,USD,US,live
+2026-12-09,TEL,TE Connectivity plc,pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.9000,211.1800,196.6434,252.5600,USD,US,live
+2026-12-09,NVS,Novartis AG,golden_cross,Trend dreht nach oben,2,4.8900,156.4950,150.9676,170.4600,USD,US,live
+2026-12-09,PAA,"Plains All American Pipeline, L.P. - Common Units representing Limited Partner Interests",pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.8900,24.4100,23.5185,26.9800,USD,US,live
+2026-12-09,HSIC,"Henry Schein, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.8800,86.1550,81.5481,95.3688,USD,US,live
+2026-12-09,GSL,Global Ship Lease Inc New,pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.8800,42.2100,40.1657,46.5700,USD,US,live
+2026-12-09,SOLV,Solventum Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.8500,87.2100,82.4852,96.6596,USD,US,live
+2026-12-09,OPLN,"OPENLANE, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.8500,35.5800,33.6447,42.9000,USD,US,live
+2026-12-09,VSAT,"ViaSat, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.8400,69.3750,58.7186,93.0300,USD,US,live
+2026-12-09,BGC,"BGC Group, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.8400,11.5550,10.7766,13.1119,USD,US,live
+2026-12-09,WEC,"WEC Energy Group, Inc.",golden_cross,Trend dreht nach oben,2,4.8200,117.9200,114.3257,125.1087,USD,US,live
+2026-12-09,INCY,Incyte Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.8200,117.1600,109.8475,132.6000,USD,US,live
+2026-12-09,CNH,CNH Industrial N.V.,pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.8200,12.0800,11.0563,14.4600,USD,US,live
+2026-12-09,VTMX,"Corporacion Inmobiliaria Vesta, S.A.B de C.V.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.8200,35.3289,33.6560,38.6746,USD,US,live
+2026-12-09,SBLK,Star Bulk Carriers Corp.,pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.8100,28.3400,26.7869,32.8800,USD,US,live
+2026-12-09,PAGP,"Plains GP Holdings, L.P. - Class A Shares representing limited partner interests",pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.8000,26.1700,25.3221,28.9600,USD,US,live
+2026-12-09,XYZ,"Block, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.7900,77.5200,70.5913,91.3775,USD,US,live
+2026-12-09,WFG,West Fraser Timber Co. Ltd,pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.7900,66.7700,62.9825,76.9900,USD,US,live
+2026-12-09,IRDM,Iridium Communications Inc,pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.7800,46.2000,43.7112,57.1800,USD,US,live
+2026-12-09,MSM,"MSC Industrial Direct Company, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.7600,118.3400,110.8142,133.9500,USD,US,live
+2026-12-09,LEVI,Levi Strauss & Co,golden_cross,Trend dreht nach oben,2,4.7500,22.9450,21.5215,25.7920,USD,US,live
+2026-12-09,BAP,Credicorp Ltd.,pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.7300,360.6550,336.6438,413.2500,USD,US,live
+2026-12-09,MAC,Macerich Company (The),pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.7100,23.7450,22.6426,26.6800,USD,US,live
+2026-12-09,MRX,Marex Group Limited,pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.7100,67.5700,60.9621,80.7857,USD,US,live
+2026-12-09,PRI,"Primerica, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.7000,283.8350,270.1312,327.2800,USD,US,live
+2026-12-09,ESNT,Essent Group Ltd.,pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.7000,63.4300,60.3219,71.8400,USD,US,live
+2026-12-09,VVX,"V2X, Inc.",golden_cross,Trend dreht nach oben,2,4.6900,82.2400,76.1231,94.4737,USD,US,live
+2026-12-09,KBR,"KBR, Inc.",golden_cross,Trend dreht nach oben,2,4.6800,37.7700,35.0619,45.3700,USD,US,live
+2026-12-09,NEM,Newmont Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.6600,112.2647,103.6086,135.2900,USD,US,live
+2026-12-09,CTS,CTS Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,2,4.6400,59.1500,54.7361,69.5500,USD,US,live
+2026-12-09,CCI,Crown Castle Inc.,golden_cross,Trend dreht nach oben,2,4.6200,85.8500,80.8869,95.7761,USD,US,live
+2026-12-09,SLGL,Sol-Gel Technologies Ltd.,golden_cross,Trend dreht nach oben,2,4.6000,208.1800,166.5628,291.4144,USD,US,live
+2026-12-09,SMMT,Summit Therapeutics Inc.,golden_cross,Trend dreht nach oben,2,4.5500,25.7550,21.3544,34.5563,USD,US,live
+2026-12-09,KIM,Kimco Realty Corporation (HC),golden_cross,Trend dreht nach oben,2,4.5100,25.1150,24.2898,26.7655,USD,US,live
+2026-12-09,AMH,American Homes 4 Rent,golden_cross,Trend dreht nach oben,2,4.5000,33.0100,31.8576,35.3147,USD,US,live
+2026-12-09,D,"Dominion Energy, Inc.",golden_cross,Trend dreht nach oben,2,4.3800,67.3600,65.1213,72.9900,USD,US,live
+2026-12-09,EPR,EPR Properties,golden_cross,Trend dreht nach oben,2,4.3100,60.4750,58.1060,65.2130,USD,US,live
+2026-12-09,CAE,CAE Inc,golden_cross,Trend dreht nach oben,2,4.1600,29.9950,28.6343,34.2400,USD,US,live
+2026-12-09,EGBN,"Eagle Bancorp, Inc.",oversold_trend,"Stark gefallen, Trend intakt",2,4.1400,30.4300,28.5332,35.0500,USD,US,live
+2026-12-09,IVZ,Invesco Ltd,pullback_sma50,Rücksetzer im Aufwärtstrend,1,3.7400,28.8250,26.8913,33.6600,USD,US,live
+2026-12-09,TTE,TotalEnergies SE,pullback_sma50,Rücksetzer im Aufwärtstrend,1,3.7400,87.6700,84.7535,95.7800,USD,US,live
+2026-12-09,SEI,"Solaris Energy Infrastructure, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,1,3.7300,67.7950,56.4323,90.5205,USD,US,live
+2026-12-09,PBT,"PBT Land and Minerals, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,1,3.7000,30.9600,27.6412,37.5976,USD,US,live
+2026-12-09,GM,General Motors Company,pullback_sma50,Rücksetzer im Aufwärtstrend,1,3.6000,83.3600,78.1371,93.8057,USD,US,live
+2026-12-09,DBK.DE,Deutsche Bank,pullback_sma50,Rücksetzer im Aufwärtstrend,1,3.5000,30.8200,28.9705,35.8450,EUR,DE,live
+2026-12-09,SVV,"Savers Value Village, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,1,3.5000,9.5900,8.6020,12.6900,USD,US,live
+2026-12-09,BNY,The Bank of New York Mellon Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,1,3.4200,144.3450,137.2371,165.8400,USD,US,live
+2026-12-09,SLG,SL Green Realty Corp,pullback_sma50,Rücksetzer im Aufwärtstrend,1,3.4000,49.4500,45.8851,60.0900,USD,US,live
+2026-12-09,BWIN,"The Baldwin Insurance Group, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,1,3.3900,32.2400,31.9918,32.7364,USD,US,live
+2026-12-09,ARCB,ArcBest Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,1,3.3200,134.3500,121.9124,176.6900,USD,US,live
+2026-12-09,VREX,Varex Imaging Corporation,pullback_sma50,Rücksetzer im Aufwärtstrend,1,3.2700,18.3251,17.9611,19.0532,USD,US,live
+2026-12-09,PHVS,Pharvaris N.V.,pullback_sma50,Rücksetzer im Aufwärtstrend,1,3.2700,32.7500,30.1385,43.2500,USD,US,live
+2026-12-09,GENI,Genius Sports Limited,pullback_sma50,Rücksetzer im Aufwärtstrend,1,3.1800,6.0350,5.2163,11.4700,USD,US,live
+2026-12-09,SAFT,"Safety Insurance Group, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,1,2.9500,104.0844,103.6179,105.0174,USD,US,live
+2026-12-09,GRFS,"Grifols, S.A.",golden_cross,Trend dreht nach oben,1,2.4400,6.9950,6.4224,9.7700,USD,US,live
+2026-12-09,JXN,Jackson Financial Inc.,oversold_trend,"Stark gefallen, Trend intakt",1,2.4000,120.6100,112.1633,150.0000,USD,US,live
+2026-12-09,DINO,HF Sinclair Corporation,oversold_trend,"Stark gefallen, Trend intakt",1,2.3400,87.0100,79.5251,129.3700,USD,US,live
+2026-12-09,MG,Mistras Group Inc,pullback_sma50,Rücksetzer im Aufwärtstrend,1,2.3100,20.2800,20.0128,21.9200,USD,US,live
+2026-12-09,BBWI,"Bath & Body Works, Inc.",golden_cross,Trend dreht nach oben,1,2.2900,16.8291,14.9602,24.9400,USD,US,live
+2026-12-09,TRST,TrustCo Bank Corp NY,oversold_trend,"Stark gefallen, Trend intakt",1,2.1900,53.2900,50.8565,59.9600,USD,US,live
+2026-12-09,PAYO,Payoneer Global Inc.,pullback_sma50,Rücksetzer im Aufwärtstrend,1,2.1400,7.2000,7.1378,7.3245,USD,US,live
+2026-12-09,RNW,ReNew Energy Global plc - Class A Shares,pullback_sma50,Rücksetzer im Aufwärtstrend,1,2.1300,6.9050,6.8356,7.6100,USD,US,live
+2026-12-09,SVAQ,Silicon Valley Acquisition Corp.,pullback_sma50,Rücksetzer im Aufwärtstrend,1,2.0000,10.2902,10.1687,10.7000,USD,US,live
+2026-12-09,SLAB,"Silicon Laboratories, Inc.",pullback_sma50,Rücksetzer im Aufwärtstrend,1,1.8300,222.4650,220.5424,226.3101,USD,US,live
+2026-12-09,TSLA,"Tesla, Inc.",golden_cross,"Trend dreht nach oben, Langfristiger Trend gebrochen",1,0.9800,355.4050,316.5254,498.8300,USD,US,live
+2026-12-09,BOSS.DE,Hugo Boss,pullback_sma50,Rücksetzer im Aufwärtstrend,1,0.9400,37.8700,37.3482,40.5200,EUR,DE,live
+2026-12-09,FSK,FS KKR Capital Corp.,golden_cross,"Trend dreht nach oben, Langfristiger Trend gebrochen",1,0.8500,10.9500,10.3258,15.8000,USD,US,live

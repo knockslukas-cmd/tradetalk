@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:38:58+00:00",
+  "generated_at": "2026-12-09T18:12:44+00:00",
   "sma_short": 50,
   "sma_long": 200,
   "indices": [
@@ -7,10 +7,10 @@
       "symbol": "^GSPC",
       "name": "S&P 500",
       "available": true,
-      "date": "2026-12-08",
-      "close": 7257.080078125,
-      "sma_short": 7542.0366015625,
-      "sma_long": 7370.922211914062,
+      "date": "2026-12-09",
+      "close": 7238.33984375,
+      "sma_short": 7533.3866015625,
+      "sma_long": 7372.663562011719,
       "above_short": false,
       "above_long": false,
       "points": -1,
@@ -20,10 +20,10 @@
       "symbol": "^IXIC",
       "name": "Nasdaq Composite",
       "available": true,
-      "date": "2026-12-08",
-      "close": 24026.10546875,
-      "sma_short": 25575.4496484375,
-      "sma_long": 25233.503916015627,
+      "date": "2026-12-09",
+      "close": 23985.1796875,
+      "sma_short": 25519.2025390625,
+      "sma_long": 25239.111435546874,
       "above_short": false,
       "above_long": false,
       "points": -1,
@@ -33,10 +33,10 @@
       "symbol": "^GDAXI",
       "name": "DAX",
       "available": true,
-      "date": "2026-12-07",
-      "close": 25799.359375,
-      "sma_short": 25611.0024609375,
-      "sma_long": 25021.050576171874,
+      "date": "2026-12-09",
+      "close": 25975.259765625,
+      "sma_short": 25633.719453125,
+      "sma_long": 25026.8554296875,
       "above_short": true,
       "above_long": true,
       "points": 1,
@@ -44,16 +44,16 @@
     }
   ],
   "vix": {
-    "value": 21.829999923706055,
+    "value": 21.559999465942383,
     "points": 0,
     "label": "erhöht",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   },
   "points": -1,
   "verdict": "neutral",
-  "liquid_count": 2803,
+  "liquid_count": 2786,
   "universe_count": 6081,
-  "failed_count": 0,
+  "failed_count": 1,
   "filters": {
     "min_price": 5,
     "min_avg_dollar_volume": 5000000,
@@ -61,13 +61,13 @@
     "max_stale_days": 7
   },
   "breadth": {
-    "above_sma50_pct": 46.05779521940778,
-    "above_sma200_pct": 44.1312879058152,
-    "new_highs": 26,
-    "new_lows": 56,
-    "advancers": 1299,
-    "decliners": 1474,
-    "setups": 303,
-    "warnings": 176
+    "above_sma50_pct": 46.76956209619526,
+    "above_sma200_pct": 44.11342426417803,
+    "new_highs": 15,
+    "new_lows": 18,
+    "advancers": 1505,
+    "decliners": 1259,
+    "setups": 294,
+    "warnings": 158
   }
 }
