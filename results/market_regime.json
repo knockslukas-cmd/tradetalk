@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:05:36+00:00",
+  "generated_at": "2026-12-16T23:23:58+00:00",
   "sma_short": 50,
   "sma_long": 200,
   "indices": [
@@ -7,10 +7,10 @@
       "symbol": "^GSPC",
       "name": "S&P 500",
       "available": true,
-      "date": "2026-12-14",
-      "close": 6984.580078125,
-      "sma_short": 7494.913388671875,
-      "sma_long": 7374.579462890625,
+      "date": "2026-12-16",
+      "close": 6974.080078125,
+      "sma_short": 7460.40658203125,
+      "sma_long": 7375.425913085937,
       "above_short": false,
       "above_long": false,
       "points": -1,
@@ -20,10 +20,10 @@
       "symbol": "^IXIC",
       "name": "Nasdaq Composite",
       "available": true,
-      "date": "2026-12-14",
-      "close": 23308.75,
-      "sma_short": 25306.9171875,
-      "sma_long": 25247.1643359375,
+      "date": "2026-12-16",
+      "close": 23448.498046875,
+      "sma_short": 25136.47375,
+      "sma_long": 25253.61123046875,
       "above_short": false,
       "above_long": false,
       "points": -1,
@@ -33,27 +33,27 @@
       "symbol": "^GDAXI",
       "name": "DAX",
       "available": true,
-      "date": "2026-12-16",
-      "close": 24962.58984375,
-      "sma_short": 25641.0716796875,
-      "sma_long": 25050.81443359375,
+      "date": "2026-12-15",
+      "close": 25141.76953125,
+      "sma_short": 25644.6552734375,
+      "sma_long": 25051.71033203125,
       "above_short": false,
-      "above_long": false,
-      "points": -1,
-      "label": "unter der 200-Tage-Linie"
+      "above_long": true,
+      "points": 0,
+      "label": "gemischt"
     }
   ],
   "vix": {
-    "value": 24.239999771118164,
+    "value": 23.770000457763672,
     "points": 0,
     "label": "erhöht",
     "date": "2026-12-16"
   },
-  "points": -3,
+  "points": -2,
   "verdict": "Gegenwind",
-  "liquid_count": 2801,
-  "universe_count": 6075,
-  "failed_count": 1,
+  "liquid_count": 2809,
+  "universe_count": 6076,
+  "failed_count": 0,
   "filters": {
     "min_price": 5,
     "min_avg_dollar_volume": 5000000,
@@ -61,13 +61,13 @@
     "max_stale_days": 7
   },
   "breadth": {
-    "above_sma50_pct": 28.73973580863977,
-    "above_sma200_pct": 34.09496608354159,
-    "new_highs": 6,
-    "new_lows": 201,
-    "advancers": 632,
-    "decliners": 2147,
-    "setups": 300,
-    "warnings": 242
+    "above_sma50_pct": 29.156283374866497,
+    "above_sma200_pct": 34.81666073335707,
+    "new_highs": 13,
+    "new_lows": 111,
+    "advancers": 1552,
+    "decliners": 1226,
+    "setups": 335,
+    "warnings": 204
   }
 }
