@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:23:58+00:00",
+  "generated_at": "2026-12-17T02:50:28+00:00",
   "sma_short": 50,
   "sma_long": 200,
   "indices": [
@@ -33,14 +33,14 @@
       "symbol": "^GDAXI",
       "name": "DAX",
       "available": true,
-      "date": "2026-12-15",
-      "close": 25141.76953125,
-      "sma_short": 25644.6552734375,
-      "sma_long": 25051.71033203125,
+      "date": "2026-12-16",
+      "close": 24823.369140625,
+      "sma_short": 25639.03546875,
+      "sma_long": 25057.87203125,
       "above_short": false,
-      "above_long": true,
-      "points": 0,
-      "label": "gemischt"
+      "above_long": false,
+      "points": -1,
+      "label": "unter der 200-Tage-Linie"
     }
   ],
   "vix": {
@@ -49,9 +49,9 @@
     "label": "erhöht",
     "date": "2026-12-16"
   },
-  "points": -2,
+  "points": -3,
   "verdict": "Gegenwind",
-  "liquid_count": 2809,
+  "liquid_count": 2810,
   "universe_count": 6076,
   "failed_count": 0,
   "filters": {
@@ -61,12 +61,12 @@
     "max_stale_days": 7
   },
   "breadth": {
-    "above_sma50_pct": 29.156283374866497,
-    "above_sma200_pct": 34.81666073335707,
+    "above_sma50_pct": 29.145907473309606,
+    "above_sma200_pct": 34.804270462633454,
     "new_highs": 13,
     "new_lows": 111,
     "advancers": 1552,
-    "decliners": 1226,
+    "decliners": 1227,
     "setups": 335,
     "warnings": 204
   }
