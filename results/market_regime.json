@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:58:17+00:00",
+  "generated_at": "2026-12-19T01:41:40+00:00",
   "sma_short": 50,
   "sma_long": 200,
   "indices": [
@@ -8,9 +8,9 @@
       "name": "S&P 500",
       "available": true,
       "date": "2026-12-18",
-      "close": 7297.77001953125,
-      "sma_short": 7438.95138671875,
-      "sma_long": 7379.396713867188,
+      "close": 7301.330078125,
+      "sma_short": 7439.022587890625,
+      "sma_long": 7379.414514160157,
       "above_short": false,
       "above_long": false,
       "points": -1,
@@ -21,9 +21,9 @@
       "name": "Nasdaq Composite",
       "available": true,
       "date": "2026-12-18",
-      "close": 24861.642578125,
-      "sma_short": 25027.4696484375,
-      "sma_long": 25272.237998046876,
+      "close": 24888.1796875,
+      "sma_short": 25028.000390625,
+      "sma_long": 25272.37068359375,
       "above_short": false,
       "above_long": false,
       "points": -1,
@@ -33,10 +33,10 @@
       "symbol": "^GDAXI",
       "name": "DAX",
       "available": true,
-      "date": "2026-12-18",
-      "close": 25464.880859375,
-      "sma_short": 25653.9584765625,
-      "sma_long": 25074.183984375,
+      "date": "2026-12-17",
+      "close": 25175.509765625,
+      "sma_short": 25646.40625,
+      "sma_long": 25066.702734375,
       "above_short": false,
       "above_long": true,
       "points": 0,
@@ -44,14 +44,14 @@
     }
   ],
   "vix": {
-    "value": 17.510000228881836,
+    "value": 17.389999389648438,
     "points": 1,
     "label": "ruhig",
     "date": "2026-12-18"
   },
   "points": -1,
   "verdict": "neutral",
-  "liquid_count": 2836,
+  "liquid_count": 2863,
   "universe_count": 6074,
   "failed_count": 0,
   "filters": {
@@ -61,13 +61,13 @@
     "max_stale_days": 7
   },
   "breadth": {
-    "above_sma50_pct": 39.28067700987306,
-    "above_sma200_pct": 39.06911142454161,
+    "above_sma50_pct": 39.015019210618235,
+    "above_sma200_pct": 38.980090813831644,
     "new_highs": 28,
-    "new_lows": 17,
-    "advancers": 1917,
-    "decliners": 901,
-    "setups": 366,
-    "warnings": 100
+    "new_lows": 19,
+    "advancers": 1894,
+    "decliners": 942,
+    "setups": 474,
+    "warnings": 101
   }
 }
