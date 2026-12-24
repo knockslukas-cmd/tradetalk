@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:44:58+00:00",
+  "generated_at": "2026-12-24T03:04:08+00:00",
   "sma_short": 50,
   "sma_long": 200,
   "indices": [
@@ -9,8 +9,8 @@
       "available": true,
       "date": "2026-12-23",
       "close": 7378.43994140625,
-      "sma_short": 7421.198984375,
-      "sma_long": 7385.372463378906,
+      "sma_short": 7411.451376953125,
+      "sma_long": 7388.055412597656,
       "above_short": false,
       "above_long": false,
       "points": -1,
@@ -22,8 +22,8 @@
       "available": true,
       "date": "2026-12-23",
       "close": 25028.962890625,
-      "sma_short": 24936.683828125,
-      "sma_long": 25297.18375,
+      "sma_short": 24887.5158203125,
+      "sma_long": 25307.428154296875,
       "above_short": true,
       "above_long": false,
       "points": -1,
@@ -35,8 +35,8 @@
       "available": true,
       "date": "2026-12-23",
       "close": 26305.619140625,
-      "sma_short": 25685.058671875,
-      "sma_long": 25098.49853515625,
+      "sma_short": 25697.885078125,
+      "sma_long": 25110.96173828125,
       "above_short": true,
       "above_long": true,
       "points": 1,
@@ -51,9 +51,9 @@
   },
   "points": 0,
   "verdict": "neutral",
-  "liquid_count": 2856,
-  "universe_count": 6069,
-  "failed_count": 0,
+  "liquid_count": 2854,
+  "universe_count": 6065,
+  "failed_count": 2,
   "filters": {
     "min_price": 5,
     "min_avg_dollar_volume": 5000000,
@@ -61,13 +61,13 @@
     "max_stale_days": 7
   },
   "breadth": {
-    "above_sma50_pct": 42.542016806722685,
-    "above_sma200_pct": 40.33613445378151,
+    "above_sma50_pct": 42.50175192711983,
+    "above_sma200_pct": 40.32936229852838,
     "new_highs": 21,
     "new_lows": 10,
     "advancers": 1924,
-    "decliners": 907,
-    "setups": 330,
+    "decliners": 906,
+    "setups": 333,
     "warnings": 118
   }
 }
