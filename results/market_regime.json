@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T21:44:06+00:00",
+  "generated_at": "2026-12-25T02:51:49+00:00",
   "sma_short": 50,
   "sma_long": 200,
   "indices": [
@@ -66,7 +66,7 @@
     "new_highs": 34,
     "new_lows": 1,
     "advancers": 2155,
-    "decliners": 649,
+    "decliners": 647,
     "setups": 343,
     "warnings": 99
   }
