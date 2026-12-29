@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:41:07+00:00",
+  "generated_at": "2026-12-29T00:56:23+00:00",
   "sma_short": 50,
   "sma_long": 200,
   "indices": [
@@ -7,10 +7,10 @@
       "symbol": "^GSPC",
       "name": "S&P 500",
       "available": true,
-      "date": "2026-12-24",
-      "close": 7430.93017578125,
-      "sma_short": 7405.691181640625,
-      "sma_long": 7391.331064453125,
+      "date": "2026-12-28",
+      "close": 7418.97021484375,
+      "sma_short": 7399.189384765625,
+      "sma_long": 7395.062814941406,
       "above_short": true,
       "above_long": true,
       "points": 1,
@@ -20,10 +20,10 @@
       "symbol": "^IXIC",
       "name": "Nasdaq Composite",
       "available": true,
-      "date": "2026-12-24",
-      "close": 25187.150390625,
-      "sma_short": 24857.40140625,
-      "sma_long": 25319.7832421875,
+      "date": "2026-12-28",
+      "close": 25090.630859375,
+      "sma_short": 24824.9534375,
+      "sma_long": 25333.676494140625,
       "above_short": true,
       "above_long": false,
       "points": -1,
@@ -44,16 +44,16 @@
     }
   ],
   "vix": {
-    "value": 14.819999694824219,
+    "value": 15.430000305175781,
     "points": 1,
     "label": "ruhig",
-    "date": "2026-12-24"
+    "date": "2026-12-28"
   },
   "points": 2,
   "verdict": "neutral",
-  "liquid_count": 2832,
+  "liquid_count": 2847,
   "universe_count": 6065,
-  "failed_count": 0,
+  "failed_count": 1,
   "filters": {
     "min_price": 5,
     "min_avg_dollar_volume": 5000000,
@@ -61,13 +61,13 @@
     "max_stale_days": 7
   },
   "breadth": {
-    "above_sma50_pct": 45.44491525423729,
-    "above_sma200_pct": 42.30225988700565,
-    "new_highs": 34,
-    "new_lows": 1,
-    "advancers": 2155,
-    "decliners": 647,
-    "setups": 343,
+    "above_sma50_pct": 44.32736213558132,
+    "above_sma200_pct": 41.97400772743238,
+    "new_highs": 12,
+    "new_lows": 6,
+    "advancers": 1235,
+    "decliners": 1565,
+    "setups": 355,
     "warnings": 99
   }
 }
