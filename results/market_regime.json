@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:35:42+00:00",
+  "generated_at": "2026-12-30T03:04:21+00:00",
   "sma_short": 50,
   "sma_long": 200,
   "indices": [
@@ -51,8 +51,8 @@
   },
   "points": 0,
   "verdict": "neutral",
-  "liquid_count": 2835,
-  "universe_count": 6065,
+  "liquid_count": 2754,
+  "universe_count": 5904,
   "failed_count": 2,
   "filters": {
     "min_price": 5,
@@ -61,13 +61,13 @@
     "max_stale_days": 7
   },
   "breadth": {
-    "above_sma50_pct": 43.668430335097,
-    "above_sma200_pct": 41.30511463844797,
-    "new_highs": 33,
+    "above_sma50_pct": 42.66521423384169,
+    "above_sma200_pct": 40.74074074074074,
+    "new_highs": 30,
     "new_lows": 6,
-    "advancers": 1093,
-    "decliners": 1711,
-    "setups": 337,
-    "warnings": 108
+    "advancers": 1045,
+    "decliners": 1677,
+    "setups": 329,
+    "warnings": 105
   }
 }
