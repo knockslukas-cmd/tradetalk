@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:40:53+00:00",
+  "generated_at": "2026-12-31T03:06:35+00:00",
   "sma_short": 50,
   "sma_long": 200,
   "indices": [
@@ -52,7 +52,7 @@
   "points": 0,
   "verdict": "neutral",
   "liquid_count": 2823,
-  "universe_count": 6064,
+  "universe_count": 6063,
   "failed_count": 2,
   "filters": {
     "min_price": 5,
