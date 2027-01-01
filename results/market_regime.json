@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:12:59+00:00",
+  "generated_at": "2027-01-01T22:36:51+00:00",
   "sma_short": 50,
   "sma_long": 200,
   "indices": [
@@ -21,9 +21,9 @@
       "name": "Nasdaq Composite",
       "available": true,
       "date": "2026-12-31",
-      "close": 24493.16796875,
-      "sma_short": 24728.225,
-      "sma_long": 25369.677744140627,
+      "close": 24493.169921875,
+      "sma_short": 24728.2250390625,
+      "sma_long": 25369.67775390625,
       "above_short": false,
       "above_long": false,
       "points": -1,
